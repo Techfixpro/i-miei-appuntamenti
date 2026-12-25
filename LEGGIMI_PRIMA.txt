@@ -1,0 +1,51 @@
+I MIEI APPUNTAMENTI - Android (progetto 1.0)
+
+App fatta apposta per telefoni Android. Non dipende da GitHub Pages o da Internet.
+
+FUNZIONI
+- Calendario mensile: giorni, mese precedente/successivo, puntino per giorni con appuntamenti.
+- Nuovo appuntamento con titolo, note, giorno e orario.
+- Scelta di quando avvisare: 5, 15, 30, 60 minuti o 1 giorno prima.
+- Due melodie originali da ascoltare e selezionare.
+- Due notifiche: una anticipata e una all'ora dell'appuntamento, con suoneria.
+- Notifiche Android ad alta priorita': possono apparire come pop-up (heads-up).
+- Modifica ed elimina appuntamenti; i promemoria vengono aggiornati.
+- Salvataggio locale sul telefono, nessun accesso a dati personali o a Internet.
+- Ripristino degli avvisi dopo riavvio del telefono.
+
+IMPORTANTE: questo ZIP contiene il PROGETTO SORGENTE, NON un file APK gia' compilato.
+Per ottenere l'APK e' necessario compilare il progetto con Android Studio o usando
+GitHub Actions. Il file APK prodotto da GitHub Actions e' nella sezione Artifacts
+della esecuzione riuscita. Il workflow e' incluso in .github/workflows/build-apk.yml.
+
+PER CHI USA XIAOMI
+Dopo l'installazione: autorizza notifiche, sveglie e promemoria; nelle impostazioni
+batteria metti 'Nessuna restrizione' e autorizza 'Avvio automatico' se disponibile.
+Se il telefono e' in modalita' silenziosa / Non disturbare, la suoneria potrebbe non
+essere riprodotta. La comparsa del pop-up dipende da impostazioni/notifiche di Android.
+
+PRIVACY
+I dati restano sul telefono; NON sono sincronizzati con Google e non sono disponibili
+su altri dispositivi. Conserverai gli appuntamenti anche a telefono offline.
+
+COMPILAZIONE IN ANDROID STUDIO
+- Apri la cartella estratta come progetto.
+- Lascia scaricare e sincronizzare Gradle e Android SDK.
+- Build > Build APK(s).
+- L'APK verra' creato in app/build/outputs/apk/debug/app-debug.apk.
+
+COMPILAZIONE SENZA ANDROID STUDIO, TRAMITE GITHUB ACTIONS
+- Crea un repository GitHub (es. promemoria-android).
+- Carica l'intera struttura di questo progetto, comprese le cartelle app/ e
+  .github/workflows/ (il punto iniziale della cartella .github e' importante).
+- Apri Actions: workflow 'Crea APK Android' > Run workflow.
+- Quando la compilazione e' completata con successo, apri il run e scarica
+  l'artifact 'I-Miei-Appuntamenti-APK'.
+- Decomprimi l'artifact per ottenere app-debug.apk.
+- Copia app-debug.apk sul telefono e installalo autorizzando il gestore file.
+
+NOTE TECNICHE
+Android SDK 35, Gradle 8.9, Android Gradle Plugin 8.7.3, Java 17, minSdk 26.
+La compilazione non e' stata eseguita qui: l'ambiente attuale non ha Android SDK.
+Non considerare il progetto pronto all'installazione finche' non e' stato creato
+l'APK e testato su un dispositivo Android.
