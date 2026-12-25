@@ -27,8 +27,6 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - name: Prepara Android
-        run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
 
       - name: Crea APK
         run: gradle --no-daemon :app:assembleDebug
