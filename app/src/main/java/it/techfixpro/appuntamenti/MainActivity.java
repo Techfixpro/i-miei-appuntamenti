@@ -75,7 +75,8 @@ public class MainActivity extends Activity {
     private LinearLayout horizontal(){LinearLayout v=new LinearLayout(this);v.setOrientation(LinearLayout.HORIZONTAL);v.setGravity(Gravity.CENTER_VERTICAL);return v;}
     private void pad(View v,int l,int t,int r,int b){v.setPadding(dp(l),dp(t),dp(r),dp(b));}
     private Button btn(String text,int color){
-        Button b=new Button(this);b.setText(text);b.setTextAllCaps(false);b.setTextSize(15);
+        Button b=new Button(this);b.setText(text);b.setAllCaps
+            (false);b.setTextSize(15);
         b.setTextColor(Color.WHITE);b.setBackground(bg(color,13));
         b.setMinHeight(dp(48));return b;
     }
